@@ -34,7 +34,7 @@ Once you've selected between 2 and 10 themes (inclusive), press Select to instal
 * If you scan a QR code whilst having shuffle themes selected, the shuffle count won't reset and attempting to shuffle install will corrupt your theme extdata. To fix this bug, 
     1. Navigate to the following folder on your SD card: `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/`
     2. Delete the corresponding folder for your region:
-    USA: `0000008f`
-    EUR: `00000098`
-    JPN: `00000082`
-    KOR: `000000A9`
+    * USA: `0000008f`
+    * EUR: `00000098`
+    * JPN: `00000082`
+    * KOR: `000000A9`
