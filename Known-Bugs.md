@@ -8,3 +8,4 @@
     * EUR: `00000098`
     * JPN: `00000082`
     * KOR: `000000A9`
+* Sometimes shuffle themes will not work, at all - if this is the case, create shuffle management extdata by selecting the stock 'Shuffle Default Themes' setting in Home Menu (see [issue #89](https://github.com/astronautlevel2/Anemone3DS/issues/89)).
