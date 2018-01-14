@@ -6,7 +6,7 @@ Anemone3DS is a custom Theme and Splashscreen manager for the Nintendo3DS, writt
 
 ### Okay, and who made it?
 
-The three main participants are astronautlevel2, Helloman892 and ZetaDesigns.
+The three main participants are astronautlevel2, Helloman892, LiquidFenrir and ZetaDesigns.
 But that doesn't mean that we did it all on our own! Anemone wouldn't be what it is without all of our other contributors.
 
 ### Awesome! How can I get it?
