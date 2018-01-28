@@ -1,7 +1,7 @@
 ## Known bugs
 
 * Scanning a theme QR as if it were a splash and vice versa are both possible. Attempting to install either as if it were the other will cause bizarre behaviour such as crashes.
-* If you scan a QR code whilst having shuffle themes selected, the shuffle count won't reset and attempting to shuffle install will corrupt your theme extdata. This can also occur in rare circumstances seemingly at random. To fix this bug, 
+* In seemingly random (at this point) circumstances, your theme management extdata can become corrupt and your console will boot to a black screen. To fix this, 
     1. Navigate to the following folder on your SD card: `/Nintendo 3DS/(32 Character ID)/(32 Character ID)/extdata/00000000/`
     2. Delete the corresponding folder for your region:
     * USA: `0000008f`
