@@ -47,4 +47,4 @@ Shuffle in Anemone is almost identical to that used by Nintendo's own Home Menu 
 In order to queue up a theme for shuffling, press `B`. A icon will appear on each theme you toggle on, and will disappear from each you toggle off. You can enqueue up to 10 themes - whilst Anemone will *let* you enqueue more than 10 or less than 2, it will refuse to actually install that many/few.  
 Once you have toggled on 2-10 themes, inclusive, hold `A`, press and hold `Down`, and finally, release `A`.
 
-There is currently a bug with BGM - more on this on [this page](https://github.com/astronautlevel2/Anemone3DS/wiki/Known-Bugs).
+~~There is currently a bug with BGM - more on this on [this page](https://github.com/astronautlevel2/Anemone3DS/wiki/Known-Bugs).~~ This has been fixed as of the next release (beginning 2018-05-09).
