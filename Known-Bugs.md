@@ -8,4 +8,5 @@
      * `EUR: 000002ce`
 	 * `JPN: 000002cc`
 * Sometimes shuffle themes will not work, at all - if this is the case, create shuffle management extdata by selecting the stock 'Shuffle Default Themes' setting in Home Menu (see [issue #89](https://github.com/astronautlevel2/Anemone3DS/issues/89)).
-* For a reason currently under investigation, shuffled themes won't loop their BGM. This can sometimes break BGM on particular themes entirely, which can be (reportedly) fixed using [Looping Audio Converter](https://github.com/libertyernie/LoopingAudioConverter).
+* ~~For a reason currently under investigation, shuffled themes won't loop their BGM. This can sometimes break BGM on particular themes entirely, which can be (reportedly) fixed using [Looping Audio Converter](https://github.com/libertyernie/LoopingAudioConverter).~~  
+Note: this has been fixed as of the next release (note added 2018-05-09).
