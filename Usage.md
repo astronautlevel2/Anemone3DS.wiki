@@ -1,9 +1,9 @@
 This sounds really cool, but how does it work?
 ---
 Anemone3DS is very ergonomic - that is, it's super easy to use.  
-Your first step is to work out which theme/splash you want to use. A good source for themes and splashes is [Theme Plaza](https://themeplaza.eu), with a browser (like Themely's for 3dsthem.es, before the developer for both took them down) coming in a release Soon:tm:.
+Your first step is to work out which theme/splash you want to use. A good source for themes and splashes is [Theme Plaza](https://themeplaza.art); Anemone ships with a browser, accessible by a touchscreen button, that allows you to browse Theme Plaza.
 
-Once you've decided what to use, you'll need to put them on your 3DS' SD card. There are two ways to do so:
+Once you've decided what to use, you'll need to put them on your 3DS's SD card. There are two ways to do so:
 
 #### Using FTP/an SD card adapter
 
@@ -46,5 +46,3 @@ The `X` button will reload your icons if they are out of order or missing.
 Shuffle in Anemone is almost identical to that used by Nintendo's own Home Menu - you select between 2 and 10 themes to shuffle together, and the current theme changes whenever you close and reopen the Home Menu.  
 In order to queue up a theme for shuffling, press `B`. A icon will appear on each theme you toggle on, and will disappear from each you toggle off. You can enqueue up to 10 themes - whilst Anemone will *let* you enqueue more than 10 or less than 2, it will refuse to actually install that many/few.  
 Once you have toggled on 2-10 themes, inclusive, hold `A`, press and hold `Down`, and finally, release `A`.
-
-~~There is currently a bug with BGM - more on this on [this page](https://github.com/astronautlevel2/Anemone3DS/wiki/Known-Bugs).~~ This has been fixed as of the next release (beginning 2018-05-09).
