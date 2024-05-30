@@ -26,5 +26,16 @@ In this directory structure, 3 sets will be installed - one named Set1, one name
 
 Another example of the directory structure. The default Other Badges set has 8 badges and uses the Anemone3DS set icon, the Pokeballs set has 2 badges and uses the custom _seticon.png, and the Pokemon Crystal Decorations set has 4 badges (1 128x128 png broken into 4 badges) and uses the default homebrew launcher set icon.
 
+![image](https://github.com/astronautlevel2/Anemone3DS/assets/7305572/76ea84e9-c478-4fb6-bf54-cf68ead5c940)
+
+An example of the badge case after installing badges with Anemone3DS.
+
+# Shortcuts
+Badges can be used as shortcuts to launch system titles. In order to do so, name the badge according to `name.<TID_LOW>.png`, where TID_LOW is the last 8 digits of the title to launch. For example, a file named `Big Lapras Doll.00021000.png` would create a badge named Big Lapras Doll that launches the NA System Settings application. This works for badge files larger than a single badge as well - all resulting badges will have the shortcut applied to them.
+
+![image](https://github.com/astronautlevel2/Anemone3DS/assets/7305572/6d9ad0c3-1bf6-481b-bf7b-58fe2f82a490)
+
+An example of the Big Lapras Doll launching System Settings.
+
 # Limitations
 The 3DS has a hardcoded limit of 1000 badges which Anemone3DS will respect. An attempt to install more than 1000 badges will result in some badges not being installed, potentially at random.
