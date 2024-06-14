@@ -1,6 +1,8 @@
 # Usage
 Anemone3DS supports badge installation by loading badge images off of your SD card and installing them to the Badge Ext Data. In order to install badges, press X to open the extra menu, or press the extra menu touchscreen icon, then press Right on the D-Pad or the Badge Install touchscreen icon.
 
+**WARNING: Installing badges overwrites existing badges. Make sure to dump your existing badges if you don't want to lose them!**
+
 ![install_options](https://github.com/astronautlevel2/Anemone3DS/assets/7305572/9d8e55df-c041-417c-8d97-bf7efa7626c4)
 
 Anemone3DS user interface with the badge install options indicated.
